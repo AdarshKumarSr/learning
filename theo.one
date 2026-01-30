@@ -1,0 +1,10 @@
+Q. What is a Remote Repository?
+
+A remote repo is:
+A Git repository hosted somewhere else
+Usually on GitHub
+
+Identified by a URL
+Example:
+
+https://github.com/adarsh/intern-crud.git
